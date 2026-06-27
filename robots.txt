@@ -1,0 +1,11 @@
+# robots.txt — Hotel Delhi Empire DX
+# https://www.hoteldelhiempiredx.in/
+
+User-agent: *
+Allow: /
+
+# Crawl-friendly: no restricted paths
+Disallow:
+
+# Sitemap
+Sitemap: https://www.hoteldelhiempiredx.in/sitemap.xml

@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependency dirs (in case anyone adds tooling later)
+node_modules/
+
+# Build output
+dist/
+build/
+.cache/
+
+# Local server / temp
+.local/
+*.tmp
